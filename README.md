@@ -39,7 +39,7 @@ Le système offre des fonctionnalités de création, modification et suppression
 l'admin doit approuver ou non
 
 ### Gestion des rendez-vous
-![Rendez-vous](images/prise.png)
+![Rendez-vous](images/prise_rv.png)
 👉 Permet aux patients de prendre des rendez-vous
 
 ### Dashboard Patients
