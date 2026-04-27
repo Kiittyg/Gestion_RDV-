@@ -9,7 +9,7 @@ Le système offre des fonctionnalités de création, modification et suppression
 ## ⚙️ Technologies utilisées
 - PHP
 - MySQL
-- HTML / CSS /Js
+- HTML / CSS /JS
 
 ---
 
